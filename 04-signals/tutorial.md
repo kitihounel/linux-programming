@@ -318,7 +318,7 @@ int main()
 }
 ```
 
-Notice that we can exit from this program with Control-Z or Control-\.
+Notice that we can exit from this program with *Control-Z* or *Control-\\*.
 
 All the signal handler does in this example is change the value of one atomic variable. 
 
