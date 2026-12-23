@@ -11,7 +11,7 @@ void ls(const char *path)
         printf("%s:\n", path);
         while ((entry = readdir(dir)) != NULL) {
             if (entry->d_name[0] != '.')
-                printf("|- %s\n", entry->d_name);
+                printf("\_ %s\n", entry->d_name);
         }
         closedir(dir);
     } else {
